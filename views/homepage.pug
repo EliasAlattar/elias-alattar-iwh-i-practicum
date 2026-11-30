@@ -1,0 +1,27 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="stylesheet" href="/css/style.css")
+  body
+    main
+      h1 Pets
+      a(href="/update-cobj") Add to this table
+
+      if pets.length
+        table
+          thead
+            tr
+              th Name
+              th Species
+              th Breed
+          tbody
+            each pet in pets
+              tr
+                td= pet.properties.name
+                td= pet.properties.species
+                td= pet.properties.breed
+      else
+        p No Pet records found.
