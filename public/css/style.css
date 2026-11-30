@@ -1,58 +1,91 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+* {
+    box-sizing: border-box;
+}
 
-body, * {
-    font-family: 'Roboto', sans-serif;
+body {
     margin: 0;
-    padding: 0;
+    min-height: 100vh;
+    padding: 48px 20px;
+    background: #f5f7fa;
+    color: #213343;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(33, 51, 67, 0.12);
 }
 
 h1 {
-    margin: 1rem;
+    margin-top: 0;
+    color: #2e475d;
 }
 
-.cards {
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    flex-wrap: wrap;
+a {
+    display: inline-block;
+    margin: 8px 0 24px;
+    color: #0068b1;
+    font-weight: 600;
 }
 
-.card {
-    flex-basis: 31%;
-    margin: 1rem 0.4rem;
-    padding: 1rem 0.4rem 2.5rem 0.4rem;
-    border: solid 1px lightgrey;
-    border-radius: 15px;
-    box-shadow: 3px 2px 6px lightgrey;
+table {
+    width: 100%;
+    border-collapse: collapse;
 }
 
-.card__email {
-    font-size: 1rem;
+th,
+td {
+    padding: 14px;
+    border-bottom: 1px solid #dfe3eb;
+    text-align: left;
 }
 
-.form-wrapper {
-    font-size: 18px;
-    max-width: 768px;
-    margin: 2rem auto;
-    padding: 2rem;
-    border: solid 1px lightgrey;
-    border-radius: 15px;
-    box-shadow: 3px 2px 6px lightgrey;
+th {
+    background: #f0f4f7;
+    color: #2e475d;
 }
 
-label, input {
-    margin-top: 5px;
-    display: block;
-    font-size: inherit;
+form {
+    display: grid;
+    gap: 10px;
 }
 
-input[type="text"] {
-    padding: .25rem;
+label {
+    margin-top: 8px;
+    font-weight: 600;
 }
 
-input[type="submit"] {
-    background-color: lightgrey;
-    border: none;
-    padding: .375rem 1rem;
-    margin-top: 10px;
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #99afbd;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input:focus {
+    border-color: #0b8484;
+    outline: 3px solid rgba(11, 132, 132, 0.15);
+}
+
+button {
+    width: fit-content;
+    margin-top: 16px;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 6px;
+    background: #ff7a59;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e66a4e;
 }
